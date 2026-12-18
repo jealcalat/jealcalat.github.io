@@ -7,15 +7,15 @@ nav: true
 nav_order: 4
 ---
 
-## [Decisiones y teoría de juegos](https://github.com/jealcalat/Decisiones_Teoria_Juegos)
+## [Decisiones y teoría de juegos](https://jealcalat.github.io/Decisiones_Teoria_Juegos_Clase/)
 
-Curso para alumnos de Licenciatura en Ingeniería Financiera. v2021
+Curso para alumnos de Licenciatura en Ingeniería Financiera.
 
 ### Contenido:
 
-- Notas de clase.
-- Exámenes y soluciones.
-- Videos de algunas clases.
+- Diapositivas de cada clase (en el navegador y en PDF).
+- Enunciados de las tareas.
+- Evaluación diagnóstica.
 
 ## [Análisis estadístico multivariado](https://github.com/jealcalat/AEM-ITESO)
 
