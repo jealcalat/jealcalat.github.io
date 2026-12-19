@@ -14,6 +14,7 @@ Curso para alumnos de Licenciatura en Ingeniería Financiera.
 ### Contenido:
 
 - Diapositivas de cada clase (en el navegador y en PDF).
+- Cuadernos de Jupyter (Python) que reproducen las cifras de cada unidad.
 - Enunciados de las tareas.
 - Evaluación diagnóstica.
 
